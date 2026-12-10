@@ -1,6 +1,6 @@
 import moment from "moment";
 
-const DATE_RANGE_DAYS = 700;
+const DATE_RANGE_DAYS = 200;
 
 export const generateRandomDate = (): string => {
   const randomDays = Math.floor(Math.random() * DATE_RANGE_DAYS);
